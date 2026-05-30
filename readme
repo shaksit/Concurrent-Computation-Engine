@@ -1,44 +1,34 @@
-# Assignment 2 - SPL
+# Concurrent Computation Engine
 
-## Names
-David Vaiser - 327297651
-Shaked Sitruk - 315105833
+A high-performance linear algebra computation engine designed for maximum CPU utilization, developed as part of the Systems Programming course.
 
-## Submission date
-05/01/2026
+## Overview
+This project focuses on advanced concurrency and synchronization. It implements a custom computational engine that utilizes multi-threading to handle complex linear algebra tasks efficiently, minimizing race conditions and maximizing performance.
+
+## Key Technical Achievements
+- **Thread Management**: Implemented custom thread pools and worker threads for optimized CPU usage.
+- **Synchronization**: Utilized advanced locking mechanisms to ensure thread safety in shared memory operations.
+- **System Performance**: Optimized task scheduling and data processing pipelines.
 
 ## Project Structure
-
-src/
-└── java files
-
-input/
-├── python auto test file
-└── input samples
-
-output/
-└── output.json
-
-pom.xml
-
-readme
+- `src/` : Java source code.
+- `input/` : Sample data and Python auto-tester.
+- `output/` : JSON output files for verification.
+- `pom.xml` : Maven configuration.
 
 ## How to Run
 
-1. Navigate to the project directory and type in terminal:
-    ```
+### 1. Build
+Navigate to the project directory and compile:
     mvn clean package
-    ```
 
-2. Then copy and change which file to test:
-    ```
+### 2. Execution
+Run the JAR file with the specified test input:
     java -jar target/lga-1.0.jar 4 input/example1.json output/output.json
-    ```
 
-3. Run all the tests:
-    ```
-    python input/tester.py
-    ```
+### 3. Automated Testing
+Run the full test suite:
+    python3 input/tester.py
 
 ## Requirements
 - Java 8 or higher
