@@ -1,0 +1,45 @@
+# Assignment 2 - SPL
+
+## Names
+David Vaiser - 327297651
+Shaked Sitruk - 315105833
+
+## Submission date
+05/01/2026
+
+## Project Structure
+
+src/
+└── java files
+
+input/
+├── python auto test file
+└── input samples
+
+output/
+└── output.json
+
+pom.xml
+
+readme
+
+## How to Run
+
+1. Navigate to the project directory and type in terminal:
+    ```
+    mvn clean package
+    ```
+
+2. Then copy and change which file to test:
+    ```
+    java -jar target/lga-1.0.jar 4 input/example1.json output/output.json
+    ```
+
+3. Run all the tests:
+    ```
+    python input/tester.py
+    ```
+
+## Requirements
+- Java 8 or higher
+- A terminal or command prompt
